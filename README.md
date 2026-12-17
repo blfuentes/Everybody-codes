@@ -122,11 +122,11 @@ https://everybody.codes/
 
 |Day      | Part 1 | Part 2 | Part 3 |
 |---------|----|----|----|
-| [Quest 1](https://everybody.codes/gridos/1/quests/1): The Battle for the Farmlands	| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest01/quest01_1.sol) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest01/quest01_2.sol) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest01/quest01_3.sol) |
-| [Quest 2](https://everybody.codes/gridos/1/quests/2): The Runes of Power				| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest02/quest02_1.sol) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest02/quest02_2.sol) | 💢 [GridOS](./EverybodyCodes_2026_GridOS_1/quest02/quest02_3.sol) |
-| [Quest 3](https://everybody.codes/gridos/1/quests/3): Mining Maestro					| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest03/quest03_1.sol) | 💢 [GridOS](./EverybodyCodes_2026_GridOS_1/quest03/quest03_2.sol) | 💢 [GridOS](./EverybodyCodes_2026_GridOS_1/quest03/quest03_3.sol) |
-| [Quest 4](https://everybody.codes/gridos/1/quests/4): Royal Smith's Puzzle			| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest04/quest04_1.sol) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest04/quest04_2.sol) | 💢 [GridOS](./EverybodyCodes_2026_GridOS_1/quest04/quest04_3.sol) |
-| [Quest 5](https://everybody.codes/gridos/1/quests/5): Pseudo-Random Clap Dance		| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest05/quest05_1.sol) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest05/quest05_2.sol) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest05/quest05_3.sol) |
+| [Quest 1](https://everybody.codes/gridos/1/quests/1): The Battle for the Farmlands	| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest01/quest01_1.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest01/quest01_2.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest01/quest01_3.gridec) |
+| [Quest 2](https://everybody.codes/gridos/1/quests/2): The Runes of Power				| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest02/quest02_1.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest02/quest02_2.gridec) | 💢 [GridOS](./EverybodyCodes_2026_GridOS_1/quest02/quest02_3.gridec) |
+| [Quest 3](https://everybody.codes/gridos/1/quests/3): Mining Maestro					| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest03/quest03_1.gridec) | 💢 [GridOS](./EverybodyCodes_2026_GridOS_1/quest03/quest03_2.gridec) | 💢 [GridOS](./EverybodyCodes_2026_GridOS_1/quest03/quest03_3.gridec) |
+| [Quest 4](https://everybody.codes/gridos/1/quests/4): Royal Smith's Puzzle			| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest04/quest04_1.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest04/quest04_2.gridec) | 💢 [GridOS](./EverybodyCodes_2026_GridOS_1/quest04/quest04_3.gridec) |
+| [Quest 5](https://everybody.codes/gridos/1/quests/5): Pseudo-Random Clap Dance		| 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest05/quest05_1.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest05/quest05_2.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_1/quest05/quest05_3.gridec) |
 
 ### 2026 The Digital Atelier [ No. 4 ]
 
@@ -177,8 +177,8 @@ https://everybody.codes/
 
 |Day      | Part 1 | Part 2 | Part 3 |
 |---------|----|----|----|
-| [Quest 1](https://everybody.codes/gridos/2/quests/1): ???	| 🥚 | 🥚 | 🥚 |
-| [Quest 2](https://everybody.codes/gridos/2/quests/2): ??? | 🥚 | 🥚 | 🥚 |
-| [Quest 3](https://everybody.codes/gridos/2/quests/3): ???	| 🥚 | 🥚 | 🥚 |
-| [Quest 4](https://everybody.codes/gridos/2/quests/4): ??? | 🥚 | 🥚 | 🥚 |
-| [Quest 5](https://everybody.codes/gridos/2/quests/5): ???	| 🥚 | 🥚 | 🥚 |
+| [Quest 1](https://everybody.codes/gridos/2/quests/1): Wrap It Up, Noodles Await   | 🥚 | 🥚 | 🥚 |
+| [Quest 2](https://everybody.codes/gridos/2/quests/2): Christmas Paperwork         | 🥚 | 🥚 | 🥚 |
+| [Quest 3](https://everybody.codes/gridos/2/quests/3): ???	                        | 🥚 | 🥚 | 🥚 |
+| [Quest 4](https://everybody.codes/gridos/2/quests/4): ???                         | 🥚 | 🥚 | 🥚 |
+| [Quest 5](https://everybody.codes/gridos/2/quests/5): ???	                        | 🥚 | 🥚 | 🥚 |
