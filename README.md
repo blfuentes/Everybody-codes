@@ -18,7 +18,7 @@ https://everybody.codes/
 | [2026 GridOs 1](#2026-gridos-tournament--no-1-) | GridOS Tournament [ No. 1 ] | 🦆🦆🦆🦆🦆 | 15/15 |
 | [2026 S4](#2026-the-digital-atelier--no-4-) | The Digital Atelier No. 4 | 🦆🦆🦆 | 9/9 |
 | [2026](#2026-lord-of-the-wings) | Lord of the Wings | 🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆🦆 | 60/60 | 
-| [2026 GridOs 2](#2026-gridos-tournament--no-2-) | GridOS Tournament [ No. 2 ] | 🦢🥚🥚🥚🥚 | 2/15 |
+| [2026 GridOs 2](#2026-gridos-tournament--no-2-) | GridOS Tournament [ No. 2 ] | 🦆🥚🥚🥚🥚 | 3/15 |
 
 ### 2024 The Kingdom of Algorithmia
 
@@ -173,11 +173,11 @@ https://everybody.codes/
 
 [https://everybody.codes/gridos/2/quests](https://everybody.codes/gridos/2/quests)
 
-🦢🥚🥚🥚🥚(0.66/5)
+🦆🥚🥚🥚🥚(1/5)
 
 |Day      | Part 1 | Part 2 | Part 3 |
 |---------|----|----|----|
-| [Quest 1](https://everybody.codes/gridos/2/quests/1): Wrap It Up, Noodles Await   | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest01/quest01_1.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest01/quest01_2.gridec) | 🥚 |
+| [Quest 1](https://everybody.codes/gridos/2/quests/1): Wrap It Up, Noodles Await   | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest01/quest01_1.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest01/quest01_2.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest01/quest01_3.gridec) |
 | [Quest 2](https://everybody.codes/gridos/2/quests/2): Christmas Paperwork         | 🥚 | 🥚 | 🥚 |
 | [Quest 3](https://everybody.codes/gridos/2/quests/3): ???	                        | 🥚 | 🥚 | 🥚 |
 | [Quest 4](https://everybody.codes/gridos/2/quests/4): ???                         | 🥚 | 🥚 | 🥚 |
