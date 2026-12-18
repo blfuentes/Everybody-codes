@@ -179,6 +179,6 @@ https://everybody.codes/
 |---------|----|----|----|
 | [Quest 1](https://everybody.codes/gridos/2/quests/1): Wrap It Up, Noodles Await   | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest01/quest01_1.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest01/quest01_2.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest01/quest01_3.gridec) |
 | [Quest 2](https://everybody.codes/gridos/2/quests/2): Christmas Paperwork         | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest02/quest02_1.gridec) | 🍗 [GridOS](./EverybodyCodes_2026_GridOS_2/quest02/quest02_2.gridec) | 🥚 |
-| [Quest 3](https://everybody.codes/gridos/2/quests/3): ???	                        | 🥚 | 🥚 | 🥚 |
+| [Quest 3](https://everybody.codes/gridos/2/quests/3): The Finest Christmas Tree   | 🥚 | 🥚 | 🥚 |
 | [Quest 4](https://everybody.codes/gridos/2/quests/4): ???                         | 🥚 | 🥚 | 🥚 |
 | [Quest 5](https://everybody.codes/gridos/2/quests/5): ???	                        | 🥚 | 🥚 | 🥚 |
