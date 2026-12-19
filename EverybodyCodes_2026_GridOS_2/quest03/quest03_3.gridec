@@ -1,0 +1,64 @@
+HEADS ABBD
+
+START **** MARK **** USSS
+MARK **** STACK_UP X*** USSS
+STACK_UP **** CLEAR_UP **** SSSU
+CLEAR_UP **** STACK_DOWN ***_ SSSS
+STACK_DOWN **** CLEAR_BASE **** SSSD
+CLEAR_BASE **** H_SCAN ***_ SSSS
+
+H_SCAN *>*_ H_SCAN ***@ SRSS
+H_SCAN *>*@ H_PUSH **** SRSR
+H_SCAN *<*@ H_BASE **** SSSL
+H_SCAN *<*_ H_SCAN **** SRSS
+H_SCAN *_*_ H_CLEAN **** SLSS
+H_SCAN *_*@ H_CLEAN **** SLSS
+H_PUSH **** H_SCAN ***@ SSSS
+
+H_BASE ***@ H_BASE **** SSSL
+H_BASE ***_ H_PRINT **** SSSR
+H_PRINT ***@ H_PRINT @*** USSR
+H_PRINT ***_ H_SCAN **** SRSL
+
+H_CLEAN *>*@ H_CLEAN ***_ SLSL
+H_CLEAN *<*@ H_CLEAN ***_ SLSL
+H_CLEAN *>*_ H_CLEAN **** SLSS
+H_CLEAN *<*_ H_CLEAN **** SLSS
+H_CLEAN *_*@ H_CLEAN ***_ SSSL
+H_CLEAN *_*_ H_ROW_UP **** SSSS
+
+H_ROW_UP **** H_FIND **** SUSS
+H_FIND *_** H_FIND **** SRSS
+H_FIND *>** H_SCAN **** SSSS
+H_FIND *<** H_SCAN **** SSSS
+H_FIND *#** V_SCAN **** SSSS
+H_FIND *X** V_SCAN **** SSSS
+
+V_SCAN **<_ V_SCAN ***@ SSUS
+V_SCAN **<@ V_PUSH **** SSUR
+V_SCAN **>@ V_BASE **** SSSL
+V_SCAN **>_ V_SCAN **** SSUS
+V_SCAN **_* V_CLEAN **** SSDS
+V_SCAN **X* V_CLEAN **** SSDS
+V_SCAN **#* V_CLEAN **** SSDS
+V_PUSH **** V_SCAN ***@ SSSS
+
+V_BASE ***@ V_BASE **** SSSL
+V_BASE ***_ V_PRINT **** SSSR
+V_PRINT ***@ V_PRINT @*** USSR
+V_PRINT ***_ V_SCAN **** SSUL
+
+V_CLEAN **>@ V_CLEAN ***_ SSDL
+V_CLEAN **<@ V_CLEAN ***_ SSDL
+V_CLEAN **>_ V_CLEAN **** SSDS
+V_CLEAN **<_ V_CLEAN **** SSDS
+V_CLEAN **_@ V_CLEAN ***_ SSSL
+V_CLEAN **__ V_NEXT_UP **** SSSS
+
+V_NEXT_UP **** V_NEXT_RIGHT **** SSUS
+V_NEXT_RIGHT **** V_TEST **** SSRS
+V_TEST **>* V_SCAN **** SSSS
+V_TEST **<* V_SCAN **** SSSS
+V_TEST **_* STOP **** SSSS
+V_TEST **#* STOP **** SSSS
+V_TEST **X* STOP **** SSSS
